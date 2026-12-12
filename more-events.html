@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <button id="btn-mouse">any thing</button>
+        <input type="text" id="user-name">
+        <script>
+            document.getElementById("btn-mouse")
+            .addEventListener('mousemove',function() {
+                
+                document.getElementById("user-name")
+                .addEventListener('focus',function () {
+                    document.body.style.backgroundColor = "gold"
+                })
+            })
+        </script>
+</body>
+</html>

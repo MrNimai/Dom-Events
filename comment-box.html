@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>my awesome comment box. Write what in your mind</h1>
+    <br>
+    <section>
+        <h3>all comment</h3>
+        <div id="continer">
+           <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti soluta commodi vitae amet officia nam perferendis, sit quo delectus rem?</p>
+           <p class="comment">Facere praesentium optio qui in ipsam consequuntur, eaque illo, nostrum a amet, maxime id officia sunt delectus expedita illum perferendis!</p>
+           <p class="comment">Reiciendis consequatur illo ut obcaecati similique adipisci inventore excepturi atque, omnis unde nulla asperiores provident facilis esse maxime. Praesentium, fuga?</p>
+        </div>
+        <form>
+          <textarea name="" id="comment-text-box" cols="60" rows="5"></textarea>
+            <br>
+            <button id="btn-post-comment" type="button">post</button>
+        </form>
+        
+    </section>
+    <script>
+        document.getElementById('btn-post-comment')
+        .addEventListener('click',function() {
+             const commentTextBox = document.getElementById('comment-text-box')
+             const newComment = commentTextBox.value
+
+            const commentContainer = document.getElementById("continer")  
+            const commentElement  = document.createElement('p')
+            commentElement.innerText = newComment;       
+             commentContainer.appendChild(commentElement)
+        })
+    </script>
+</body>
+</html>
